@@ -1,0 +1,1 @@
+window.CFG={phone:"923046740022",email:"multanamir382@gmail.com"};
