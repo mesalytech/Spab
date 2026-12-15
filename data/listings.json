@@ -1,1 +1,146 @@
-
+[
+ {
+  "id": "m1",
+  "title": "Modern 10 Marla House, DHA Multan",
+  "purpose": "sale",
+  "type": "house",
+  "city": "Multan",
+  "price": 24500000,
+  "beds": 4,
+  "baths": 4,
+  "size": "10 Marla",
+  "featured": true,
+  "area": "Prime location",
+  "description": "Sample listing. Replace with your own data in data/listings.json.",
+  "images": [
+   "img/p1.svg"
+  ],
+  "source": "",
+  "sourceUrl": "",
+  "status": "available",
+  "manual": true,
+  "missing": 0,
+  "firstSeen": "2026-12-15",
+  "lastSeen": "2026-12-15"
+ },
+ {
+  "id": "m2",
+  "title": "5 Marla Home near Bosan Road",
+  "purpose": "sale",
+  "type": "house",
+  "city": "Multan",
+  "price": 11500000,
+  "beds": 3,
+  "baths": 3,
+  "size": "5 Marla",
+  "featured": true,
+  "area": "Prime location",
+  "description": "Sample listing. Replace with your own data in data/listings.json.",
+  "images": [
+   "img/p2.svg"
+  ],
+  "source": "",
+  "sourceUrl": "",
+  "status": "available",
+  "manual": true,
+  "missing": 0,
+  "firstSeen": "2026-12-15",
+  "lastSeen": "2026-12-15"
+ },
+ {
+  "id": "m3",
+  "title": "Commercial Shop on Abdali Road",
+  "purpose": "rent",
+  "type": "shop",
+  "city": "Multan",
+  "price": 120000,
+  "beds": 0,
+  "baths": 1,
+  "size": "450 sq ft",
+  "featured": true,
+  "area": "Prime location",
+  "description": "Sample listing. Replace with your own data in data/listings.json.",
+  "images": [
+   "img/p3.svg"
+  ],
+  "source": "",
+  "sourceUrl": "",
+  "status": "available",
+  "manual": true,
+  "missing": 0,
+  "firstSeen": "2026-12-15",
+  "lastSeen": "2026-12-15"
+ },
+ {
+  "id": "m4",
+  "title": "1 Kanal Plot, Wapda Town",
+  "purpose": "sale",
+  "type": "plot",
+  "city": "Lahore",
+  "price": 38000000,
+  "beds": 0,
+  "baths": 0,
+  "size": "1 Kanal",
+  "featured": false,
+  "area": "Prime location",
+  "description": "Sample listing. Replace with your own data in data/listings.json.",
+  "images": [
+   "img/p4.svg"
+  ],
+  "source": "",
+  "sourceUrl": "",
+  "status": "available",
+  "manual": true,
+  "missing": 0,
+  "firstSeen": "2026-12-15",
+  "lastSeen": "2026-12-15"
+ },
+ {
+  "id": "m5",
+  "title": "Upper Portion for Rent, Gulgasht",
+  "purpose": "rent",
+  "type": "house",
+  "city": "Multan",
+  "price": 55000,
+  "beds": 3,
+  "baths": 2,
+  "size": "7 Marla",
+  "featured": false,
+  "area": "Prime location",
+  "description": "Sample listing. Replace with your own data in data/listings.json.",
+  "images": [
+   "img/p5.svg"
+  ],
+  "source": "",
+  "sourceUrl": "",
+  "status": "available",
+  "manual": true,
+  "missing": 0,
+  "firstSeen": "2026-12-15",
+  "lastSeen": "2026-12-15"
+ },
+ {
+  "id": "m6",
+  "title": "Corner Shop, Faisal Town",
+  "purpose": "sale",
+  "type": "shop",
+  "city": "Faisalabad",
+  "price": 9800000,
+  "beds": 0,
+  "baths": 1,
+  "size": "300 sq ft",
+  "featured": false,
+  "area": "Prime location",
+  "description": "Sample listing. Replace with your own data in data/listings.json.",
+  "images": [
+   "img/p6.svg"
+  ],
+  "source": "",
+  "sourceUrl": "",
+  "status": "available",
+  "manual": true,
+  "missing": 0,
+  "firstSeen": "2026-12-15",
+  "lastSeen": "2026-12-15"
+ }
+]

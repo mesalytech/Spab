@@ -1,0 +1,24 @@
+[
+ {
+  "name": "Example feed (replace)",
+  "enabled": false,
+  "url": "https://example.com/feed.json",
+  "format": "json",
+  "itemsPath": "items",
+  "map": {
+   "title": "title",
+   "price": "price",
+   "city": "city",
+   "type": "type",
+   "purpose": "purpose",
+   "area": "area",
+   "size": "size",
+   "beds": "beds",
+   "baths": "baths",
+   "description": "description",
+   "images": "images",
+   "url": "url",
+   "status": "status"
+  }
+ }
+]
